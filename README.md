@@ -237,7 +237,7 @@ Before deploying:
 
 ## License
 
-All rights reserved. This is not open source: do not copy or reuse the code without written permission. See [LICENSE](LICENSE).
+This project is licensed under the MIT License.
 
 ## Credits
 
